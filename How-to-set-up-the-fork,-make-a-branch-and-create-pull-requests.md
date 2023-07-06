@@ -8,12 +8,10 @@ https://github.com/auxfuse/hackathon-git-labs/blob/main/basic.md
 ---
 **1st STEPS FOR OUR PROJECT**
 Create an env.py file in the root 
-get the info from Ivette or Rachel for database, secret key and cloudinary (Cannot add here for security reasons)
+get the info for database, secret key and AWS (Cannot add here for security reasons)
 
 In terminal add **pip3 install -r requirements.txt** this adds everything from the requirements into your workspace.
 ---
-the heroku link to the deployed project is 
-https://rising-women.herokuapp.com/
 
 Get started! Make your first PR
 
