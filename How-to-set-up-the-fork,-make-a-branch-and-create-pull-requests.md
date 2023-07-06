@@ -65,7 +65,7 @@ IF USING GITPOD
 
 We are almost there!
 
-- Go to the original repo: https://github.com/IvetteMcDermott/GroupProjectDjango 
+- Go to the original repo: https://github.com/RozWelch/spice_girls_reloaded
 - From here, click on the "Pull requests" tab, located in the top navigational menu of the repository.
 
 
